@@ -1,0 +1,11 @@
+export { BoundedMap } from './bounded-map.js';
+export { CookieStore, CookieStatus, fingerprintRequest } from './cookie-store.js';
+export { EarlyDataTracker, AttemptState, attemptKey } from './early-data-tracker.js';
+export { Backend, BackendPool } from './backend-pool.js';
+export { WaitQueue } from './wait-queue.js';
+export { RequestTracker } from './request-tracker.js';
+export { MigrationCache } from './migration-cache.js';
+export { TFOProxy, Outcome } from './tfo-proxy.js';
+export { TfoClient } from './client.js';
+export { TfoCluster } from './cluster.js';
+export { hashFingerprint, randomToken, monotonicFactory, percentile } from './util.js';

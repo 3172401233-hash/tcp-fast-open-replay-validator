@@ -1,0 +1,15 @@
+{
+  "name": "tcp-fast-open-replay-validator",
+  "version": "1.0.0",
+  "description": "Validator for TCP Fast Open cookie rotation, early-data replay and connection migration semantics.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/performance.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
